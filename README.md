@@ -1,7 +1,10 @@
 # Mis fotos — descargas
 
-Aquí solo se publica el programa **MisFotos.exe** para Windows (sin código ni datos personales).
+Aquí solo se publican los programas ya preparados (sin código ni datos personales).
 
-**Descargar:** entra en [Releases](../../releases/latest) y pulsa **MisFotos.exe**.
+| Dónde | Archivo | Descarga directa |
+|---|---|---|
+| Ordenador Windows (el que lee las fotos del NAS) | MisFotos.exe | [Descargar](https://github.com/pabrodta/organizador-fotos-actualizaciones/releases/latest/download/MisFotos.exe) |
+| Móvil, tablet o Google TV (Android) | MisFotos.apk | [Descargar](https://github.com/pabrodta/organizador-fotos-actualizaciones/releases/latest/download/MisFotos.apk) |
 
-La app instalada se actualiza sola desde aquí.
+Las dos se actualizan solas desde aquí.
